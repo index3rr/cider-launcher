@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Cider
+Exec=python3 ~/.local/bin/cider_launcher.py --branch=master --arch=x86_64 --command=cider-wrapper --file-forwarding sh.cider.Cider @@u %U @@
+Terminal=false
+Type=Application
+Icon=sh.cider.Cider
+StartupWMClass=Cider
+Comment=A new cross-platform Apple Music experience based on Electron and Vue.js written from scratch with performance in mind.
+MimeType=x-scheme-handler/ame;x-scheme-handler/cider;x-scheme-handler/itms;x-scheme-handler/itmss;x-scheme-handler/musics;x-scheme-handler/music;
+Categories=AudioVideo;
+X-Desktop-File-Install-Version=0.28
+X-Flatpak=sh.cider.Cider
